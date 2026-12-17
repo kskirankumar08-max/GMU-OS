@@ -1,0 +1,11 @@
+﻿*.o
+*.pyc
+*.img
+*.fd
+*.docx
+__pycache__/
+/scratch/
+/disk_images/
+/disk_images_diag/
+Thumbs.db
+.DS_Store

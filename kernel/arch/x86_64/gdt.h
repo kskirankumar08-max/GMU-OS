@@ -1,0 +1,28 @@
+#ifndef GMU_GDT_H
+#define GMU_GDT_H
+
+#include <stdint.h>
+
+/* GDT Segment Selectors */
+#define KERNEL_CS 0x08
+#define KERNEL_DS 0x10
+
+/* 64-bit GDT Entry (8 bytes) */
+typedef struct {
+    uint16_t limit_low;
+    uint16_t base_low;
+    uint8_t  base_mid;
+    uint8_t  access;
+    uint8_t  granularity;
+    uint8_t  base_high;
+} __attribute__((packed)) gdt_entry_t;
+
+/* GDT Pointer for LGDT */
+typedef struct {
+    uint16_t limit;
+    uint64_t base;
+} __attribute__((packed)) gdt_ptr_t;
+
+void gdt_init(void);
+
+#endif /* GMU_GDT_H */

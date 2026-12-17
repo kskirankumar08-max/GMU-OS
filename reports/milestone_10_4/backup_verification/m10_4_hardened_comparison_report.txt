@@ -1,0 +1,15 @@
+====================================================================
+  GMU OS 0.2 POST-M10.4 HARDENED BACKUP VERIFICATION REPORT
+====================================================================
+Active Workspace:  C:\Users\kiran_u0n5yyh\Downloads\os_pbl\GMU_OS_0.2_64BIT
+Backup Location:   C:\Users\kiran_u0n5yyh\Downloads\os_pbl\GMU_OS_0.2_BACKUP_M10_4_HARDENED_VERIFIED
+Workspace Files:   288
+Backup Files:      288
+Total Workspace Size: 129836950 bytes
+Total Backup Size:    129836950 bytes
+--------------------------------------------------------------------
+Missing Files in Backup:    0
+Unexpected Files in Backup: 0
+Hash Mismatches:            0
+--------------------------------------------------------------------
+VERDICT: 100% VERIFIED EXACT MATCH

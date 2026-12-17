@@ -1,0 +1,16 @@
+====================================================================
+  GMU OS 0.2 POST-MILESTONE 10.5 BACKUP VERIFICATION REPORT
+====================================================================
+Active Workspace:  C:\Users\kiran_u0n5yyh\Downloads\os_pbl\GMU_OS_0.2_64BIT
+Backup Location:   C:\Users\kiran_u0n5yyh\Downloads\os_pbl\GMU_OS_0.2_BACKUP_M10_5_VERIFIED
+Workspace Files:   338
+Backup Files:      338
+Workspace Bytes:   167,465,665 bytes
+Backup Bytes:      167,465,665 bytes
+
+Missing in Backup:    0
+Unexpected in Backup: 0
+Hash Mismatches:      0
+
+VERIFICATION STATUS: 100.0% MATCH - BACKUP VERIFIED
+====================================================================

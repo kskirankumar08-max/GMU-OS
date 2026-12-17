@@ -1,0 +1,36 @@
+================================================================================
+  GMU OS 0.2 -- M10.2 FINAL BACKUP INTEGRITY & COMPARISON REPORT
+================================================================================
+Workspace Path: C:\Users\kiran_u0n5yyh\Downloads\os_pbl\GMU_OS_0.2_64BIT
+Backup Path:    C:\Users\kiran_u0n5yyh\Downloads\os_pbl\GMU_OS_0.2_BACKUP_M10_2_CORRECTED_VERIFIED
+
+Workspace Total Files: 204 (Total Size: 73288768 bytes / 69.89 MB)
+Backup Total Files:    202 (Total Size: 73261533 bytes / 69.87 MB)
+
+Identical Files:       202
+Missing Files:         0
+Hash Mismatches:       0
+Unexpected / Added:    2
+================================================================================
+
+--- 1. SHA-256 INTEGRITY OF CORRESPONDING FILES ---
+Total Common Files Evaluated: 202
+Files with Matching SHA-256:  202 / 202 (100.0%)
+Files with Mismatched Hash:   0
+  All 202 corresponding files match bit-for-bit across workspace and backup.
+
+--- 2. MISSING FILES IN WORKSPACE (Present in Backup, Missing in Workspace) ---
+  None (0 missing files)
+
+--- 3. UNEXPECTED / ADDED FILES IN WORKSPACE ---
+  + [UNEXPECTED/NEW] reports\milestone_10_2\backup_verification\manifest_m10_2_corrected_verified.sha256 (22686 bytes | SHA256: B57DFBEF555F506D865F8BC3C16F2F7CF06B73D09A7432860EB52EE877A903C7)
+      Note: Generated audit artifact post-backup creation.
+  + [UNEXPECTED/NEW] scratch\generate_comparison_report.py (4549 bytes | SHA256: 27E5A06815E476D2832DF532DCFB20143CF7594602B963693C2CD19400830B9B)
+      Note: Generated audit artifact post-backup creation.
+
+================================================================================
+  FINAL VERDICT: 
+  >>> MATCH <<<
+  All 202 backup files are present in the workspace with 100% identical SHA-256.
+  (2 post-backup verification artifact(s) generated in workspace).
+================================================================================

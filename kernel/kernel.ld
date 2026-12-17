@@ -1,0 +1,42 @@
+OUTPUT_FORMAT("elf64-x86-64")
+OUTPUT_ARCH(i386:x86-64)
+ENTRY(_start)
+
+SECTIONS
+{
+    /* Load kernel at 2 MB physical boundary */
+    . = 0x00200000;
+    _kernel_start = .;
+
+    .text : ALIGN(4K)
+    {
+        *(.text.entry)
+        *(.text .text.*)
+    }
+
+    .rodata : ALIGN(4K)
+    {
+        *(.rodata .rodata.*)
+    }
+
+    .data : ALIGN(4K)
+    {
+        *(.data .data.*)
+    }
+
+    .bss : ALIGN(4K)
+    {
+        *(COMMON)
+        *(.bss .bss.*)
+    }
+
+    . = ALIGN(4K);
+    _kernel_end = .;
+
+    /DISCARD/ :
+    {
+        *(.comment)
+        *(.note.*)
+        *(.eh_frame)
+    }
+}
